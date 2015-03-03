@@ -21,7 +21,7 @@ Resource                            | Method | Description
 `/participants/<guid>`               | PUT    | Updates information about a participant
 `/participants/<guid>`               | DELETE | Deletes a participant
 `/participants/<guid>/devices`       | GET    | Gets a full list of devices associated with a participant (both activated and not activated)
-`/participants/<guid>/devices/<guid>`| POST   | Requests API activation for a device
+`/participants/<guid>/devices/<guid>`| PUT    | Requests API activation for a device
 `/participants/<guid>/devices/<guid>`| DELETE | Requests API deactivation for a device
 
 ### JSON format specification
