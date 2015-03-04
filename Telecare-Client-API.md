@@ -31,7 +31,8 @@ Resource                             | Method | Description
     "id": "d3c9bb26-5073-4000-a9c6-63b028ea2fe7",
     "firstName": "Dorothy",
     "lastName": "Drake",
-    "dob": "1945/08/30"
+    "dob": "1945/08/30",
+    "gender": "female"
 }
 ````
 
